@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/.venv/
+__pycache__/
+*.py[cod]
+
+# Build output
+frontend/dist/
+
+# Local data & uploads
+backend/data/
+backend/uploads/
+backend/processed/
+backend/snapshots/
+backend/models/*.pt
+
+# Netlify local link state
+.netlify/
+
+# Env files
+.env
+.env.local
+*.log
